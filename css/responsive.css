@@ -1,0 +1,41 @@
+/* Responsive Veterinaria */
+@media (max-width: 1024px) {
+    .hero h1 { font-size: 2.8rem; }
+    .quick-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+}
+
+@media (max-width: 768px) {
+    .section { padding: 60px 0; }
+    .nav-wrap { padding: 0 15px; }
+    
+    .menu-toggle { display: flex; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; }
+    .menu-toggle span { width: 25px; height: 3px; background: var(--primary); border-radius: 3px; }
+    
+    .main-nav {
+        display: flex;
+        position: fixed; top: 70px; left: -100%;
+        width: 100%; height: calc(100vh - 70px);
+        background: white; flex-direction: column;
+        padding: 40px 20px; transition: var(--transition);
+        z-index: 999;
+    }
+    .main-nav.active { left: 0; }
+
+    .hero-grid { grid-template-columns: 1fr; text-align: center; }
+    .hero-actions { justify-content: center; }
+
+    .quick-grid { grid-template-columns: 1fr; }
+    .products-grid, .categories-grid { grid-template-columns: 1fr; }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+    .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+    .footer-bottom-inner { flex-direction: column; text-align: center; padding-right: 0; padding-bottom: 34px; }
+}
+
+@media (max-width: 600px) {
+    .emergency-inner { flex-direction: column; gap: 2px; text-align: center; padding-top: 6px; padding-bottom: 6px; }
+    .form-row { grid-template-columns: 1fr; gap: 0; }
+    .contact-form { padding: 26px 20px; }
+    .testimonial-card { padding: 22px; }
+}
