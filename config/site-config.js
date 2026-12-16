@@ -61,7 +61,7 @@ window.siteConfig = {
             category: 'consultas',
             description: 'Evaluación física completa, control de peso y diagnóstico preventivo.',
             price: '45.00',
-            image: 'assets/images/productos/consultas.jpg',
+            image: 'assets/images/categorias/consultas.jpg',
             featured: true
         },
         {
@@ -69,7 +69,7 @@ window.siteConfig = {
             category: 'vacunas',
             description: 'Inmunización esencial contra enfermedades virales comunes.',
             price: '65.00',
-            image: 'assets/images/productos/vacunas.webp',
+            image: 'assets/images/categorias/vacunas.webp',
             featured: true
         },
         {
@@ -85,7 +85,7 @@ window.siteConfig = {
             category: 'vacunas',
             description: 'Aplicación de pipeta o pastilla según el peso de la mascota.',
             price: '35.00',
-            image: 'assets/images/productos/farmacia.jpg',
+            image: 'assets/images/categorias/farmacia.jpg',
             featured: false
         },
         {
